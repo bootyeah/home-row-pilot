@@ -54,8 +54,15 @@ $+!.::Send "+{End}"
 *d::SendText "="
 *a::SendText "("
 *z::SendText ")"
+*x::SendText "{"
+*c::SendText "}"
 *q::SendText "-"
 *e::SendText "+"
+*h::SendText "<"
+*g::SendText ">"
+*v::SendText "\"
+
+
 
 #HotIf
 
